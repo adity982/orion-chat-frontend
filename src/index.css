@@ -1,0 +1,36 @@
+/* === Chat Message Styles === */
+
+.message-container {
+  display: flex;
+  margin-bottom: 12px;
+  padding: 0 10px;
+}
+
+.message-bubble {
+  padding: 10px 15px;
+  border-radius: 18px;
+  max-width: 75%;
+  line-height: 1.4;
+}
+
+/* Styles for messages YOU SEND */
+.sent {
+  justify-content: flex-end; /* Aligns the whole container to the right */
+}
+
+.sent .message-bubble {
+  background-color: #2563eb; /* A nice blue */
+  color: white; /* White text on a blue background */
+  border-bottom-right-radius: 4px; /* Gives it a "tail" */
+}
+
+/* Styles for messages YOU RECEIVE */
+.received {
+  justify-content: flex-start; /* Aligns the whole container to the left */
+}
+
+.received .message-bubble {
+  background-color: #4b5563; /* A dark gray */
+  color: #e5e7eb; /* Light gray text on a dark gray background */
+  border-bottom-left-radius: 4px; /* Gives it a "tail" */
+}
